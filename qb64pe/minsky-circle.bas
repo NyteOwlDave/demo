@@ -20,12 +20,12 @@ Dim Shared x As Long
 Dim Shared y As Long
 Dim i As Integer
 
-x = 150
+x = 200
 y = 0
 cx = SW% / 2
 cy = SH% / 2
 
-imax% = 100
+imax% = 101
 
 ' Draw Initial Point
 xp = x + cx
@@ -37,6 +37,7 @@ For i = 0 To imax%
     xp = (x + cx)
     yp = (y + cy)
     Line -(xp, yp), _RGB32(0, 255, 180)
+    'PSet (xp, yp), _RGB32(0, 255, 180)
     Minsky x, y
 Next i
 
