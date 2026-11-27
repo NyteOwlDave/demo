@@ -1,0 +1,5 @@
+10 CLS
+20 X = 1
+30 FOR Y = X TO X * 20
+40 PRINT Y,
+50 NEXT Y
