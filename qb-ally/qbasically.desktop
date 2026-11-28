@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=QBasically
+Exec=xdg-open https://www.qbasically.com/
+Icon=/home/dave/Icons/logo/basic.png
+Type=Application
+# qbasically.desktop
+

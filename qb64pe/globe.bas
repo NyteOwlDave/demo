@@ -5,7 +5,7 @@
 _Title "Globe Animation ~ Selmet Kavala"
 
 DefInt A-Z
-DECLARE SUB DrawPoints (Colour)
+DECLARE SUB DrawPoints (Colour&)
 DECLARE SUB SetupBall ()
 DECLARE SUB Rotate ()
 
@@ -72,14 +72,13 @@ Loop Until InKey$ <> ""
 End
 
 '{mystery procedure}
-Sub DrawPoints (Colour)
-    ' Colour = 15
+Sub DrawPoints (Colour&)
     For i = 1 To Slices
         For i2 = 1 To PPS
             If (points(i, i2).Z >= 0) _
             And (points(i, i2).x < SW&) And (points(i, i2).x >= 0) _
             And (points(i, i2).y >= 0) And (points(i, i2).y < SH&) Then
-                PSet (points(i, i2).x, points(i, i2).y), Colour
+                PSet (points(i, i2).x, points(i, i2).y), Colour&
             End If
         Next i2
     Next i

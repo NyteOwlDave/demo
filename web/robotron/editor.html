@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<style type="text/css">
+@import url("http://nyteowldave.github.io/owl/owl.css");
+
+.description { text-align : center; }
+</style>
+<meta name="generator" content="ReText 7.2.3">
+<title>editor</title>
+<style type="text/css">
+</style>
+</head>
+<body>
+<p><meta charset="utf-8"></p>
+<style>
+@import url("./robotron.css");
+</style>
+
+<style>
+#sip {
+    min-height : 60px  !important;
+    max-height : calc( 100vh - 120px ) !important;
+    resize     : both  !important;
+    overflow   : scroll;
+}
+</style>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h1>Robotron Font</h1>
+<hr>
+<h2>Editions</h2>
+<blockquote>
+<p><a href="http://dave-tower/demo/web/robotron/" title="Tower Edition">Tower</a>
+<a href="./">File System</a></p>
+</blockquote>
+<hr>
+<div center>
+  <textarea id="sip" class="siox" wrap="off"></textarea>
+</div>
+
+<hr>
+<div center>
+ <select id="font_family">
+Sperrschrift
+  <option value="robotronfontelit"> Robotron Elite  </option>
+  <option value="robotronfontpica"> Robotron Pica </option>
+  <option value="robotronfontsper"> Robotron Sperrschrift </option>
+ </select>
+ <input id="font_pixels" type="number" value="32" />
+</div>
+
+<hr>
+<div center>
+ <button onclick="update(event)">Update</button>
+</div>
+
+<hr>
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+; doc = ( document )
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function main( event ) {
+    const _c = ( console );
+    const _w = ( window  );
+    try {
+        doc . title = "Robotron Font";
+        sip . value = "NyteOwl Computer Software";
+        _update();
+    } catch ( e ) {
+        _c . error ( e );
+        _w . alert ( e );
+    }
+}
+
+addEventListener( "load", main );
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function _update() {
+    const st = sip.style;
+    st . fontFamily = font_family . value;
+    st . fontSize = read_int( font_pixels, 8, 256 ) + "px";
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function update( event ) {
+    const _c = ( console );
+    const _w = ( window  );
+    try {
+        _update();
+    } catch ( e ) {
+        _c . error ( e );
+        _w . alert ( e );
+    }
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function read_int( ge, lo, hi ) {
+    let n = Math.abs( parseFloat( ge.value ) );
+    if ( isFinite( n ) ) {
+        n = Math.min( n, hi );
+        return Math.max( n, lo );
+    }
+    return ( lo );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+/*
+	robotron.css
+*/
+
+@font-face {
+	font-family: "robotronfontpica";
+	font-weight: normal;
+	font-style: normal;
+	src: url("./font/robotronfontpica.woff") format('woff');
+}
+
+@font-face {
+	font-family: "robotronfontelit";
+	font-weight: normal;
+	font-style: normal;
+	src: url("./font/robotronfontelit.woff") format('woff');
+}
+
+@font-face {
+	font-family: "robotronfontsper";
+	font-weight: normal;
+	font-style: normal;
+	src: url("./font/robotronfontsper.woff") format('woff');
+}
+
