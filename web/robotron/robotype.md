@@ -1,3 +1,5 @@
+<head> <link rel="icon" href="./favicon.ico" /> </head>
+
 <style>
 @import url("http://dave-tower/style/arwen.css");
 @import url("http://dave-tower/demo/web/robotron/robotron.css");
@@ -23,6 +25,12 @@ html, body {
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
+[robo-store]:
+<http://dave-omega/app/robotron/robodocs.html>
+"Omega Edition"
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
 <h1 id="caption"> Robo-Type </h1>
 
 ----------------------------------------------------------------
@@ -36,6 +44,7 @@ Type stuff here ...
 # More Stuff
 
 > [Robo-Editor](./editor.html)
+> [Robo-Store][robo-store]
 
 ----------------------------------------------------------------
 
