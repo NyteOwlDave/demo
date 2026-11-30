@@ -406,6 +406,8 @@ End Sub
 ' Prepare Matrix for Rotation about Arbitrary Vector
 Sub MtxRotateVec (theta#, v As Vec3, m As Mtx3)
     MtxPos 0, 0, 0, m
+    ' Rodriguez Matrix Notes
+    ' https://nyteowldave.github.io/notes/math/xform/rodriguez-mtx.html
 End Sub
 
 'Prepare Uniform Scaling Matrix
@@ -639,7 +641,6 @@ End Sub
 
 Sub CubeWireFrame (c As Cube, m As Mtx3)
     Dim v(8) As Vec3
-    Color _RGB32(250, 215, 15)
     For i = 0 To 7
         MtxApply m, c.v(i), v(i)
         VecFlatten v(i), v(i)
@@ -648,12 +649,15 @@ Sub CubeWireFrame (c As Cube, m As Mtx3)
         End If
     Next i
     ' Front Face's Edges
+    Color _RGB32(255, 120, 120)
     LineSeg v(0), v(1): LineSeg v(1), v(2)
     LineSeg v(2), v(3): LineSeg v(3), v(0)
     ' Back Face's Edges
+    Color _RGB32(120, 255, 120)
     LineSeg v(7), v(6): LineSeg v(6), v(5)
     LineSeg v(5), v(4): LineSeg v(4), v(7)
     ' Edges Connecting Front to Back
+    Color _RGB32(120, 120, 255)
     LineSeg v(0), v(7): LineSeg v(1), v(6)
     LineSeg v(2), v(5): LineSeg v(3), v(4)
 
