@@ -1,4 +1,7 @@
-<meta charset="utf-8">
+<head>
+ <link rel="icon" href="./favicon.ico" />
+ <meta charset="utf-8" />
+</head>
 
 <style>
 @import url("./robotron.css");
@@ -13,6 +16,14 @@
 }
 </style>
 
+<style>
+.logo-icon {
+	width : 100px;
+	border-radius : 19px;
+	box-shadow : 0px 0px 19px gold;
+}
+</style>
+
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 [me-tower]:
@@ -22,6 +33,10 @@
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 # Robotron Font
+
+<div center>
+ <img class="logo-icon" src="./robotron.png" />
+</div>
 
 ----------------------------------------------------------------
 
@@ -53,6 +68,12 @@ Sperrschrift
 <div center>
  <button onclick="update(event)">Update</button>
 </div>
+
+----------------------------------------------------------------
+
+# More Stuff
+
+> [Robo-Type](./robotype.html)
 
 ----------------------------------------------------------------
 
