@@ -408,6 +408,26 @@ Sub MtxRotateVec (theta#, v As Vec3, m As Mtx3)
     MtxPos 0, 0, 0, m
     ' Rodriguez Matrix Notes
     ' https://nyteowldave.github.io/notes/math/xform/rodriguez-mtx.html
+    vx = v.x: vy = v.y: vz = v.z
+    mag = VecLen#(v)
+    If mag < 1E-20 Then
+        vx = 0: vy = 0: vz = 1
+    Else
+        k = 1 / mag
+        vx = vx * k
+        vy = vy * k
+        vz = vz * k
+    End If
+    c = Cos(theta#): s = Sin(theta#): t = c - 1
+    mtx.d(0, 0) = t * vx * vx + c
+    mtx.d(0, 1) = t * vx * vy - s * vz
+    mtx.d(0, 2) = t * vx * vz + s * vy
+    mtx.d(1, 0) = t * vx * vy + s * uz
+    mtx.d(1, 1) = t * vy * vy + c
+    mtx.d(1, 2) = t * vy * vz - s * ux
+    mtx.d(2, 0) = t * vx * vz - s * uy
+    mtx.d(2, 1) = t * vy * vz + s * ux
+    mtx.d(2, 2) = t * vz * vz + c
 End Sub
 
 'Prepare Uniform Scaling Matrix
