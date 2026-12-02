@@ -1,8 +1,14 @@
 <style>
 #view_screen {
+	position   : fixed;
+	box-sizing : border-box;
+	left       : 0;
+	top        : 0;
+	width      : 100vw;
+	height     : 100vh;
+	z-index    : -10;
 }
 </style>
-
 
 <script>
 class Screen {
@@ -65,13 +71,46 @@ Screen.ID = "view_screen";
 
 <script>
 class Computer {
-	constructor( ) {}
+	constructor( hostname ) {
+		const decal = "🖥️";
+		this.state = { hostname };
+	}
+	get decal() {}
+	get hostname() {
+		return this.state.hostname;
+	}
+	icon() {}
+	
 }
 </script>
 
 <script>
 class Circle {
-	constructor() {}
+	constructor( center, radius ) {
+		this.state = { center, radius };
+	}
+	get radius() {
+		return this.state.radius;
+	}
+	get center() {
+		return this.state.center;
+	}
+	draw( gfx ) {
+		const v = this.center;
+		const r = this.radius;
+		gfx . beginPath();
+		gfx . ellipse( v.x, v.y, r, r, 0, 2*PI, 0 );
+		gfx . stroke();
+	}
+	gadget( owner ) {
+		const v = this.center;
+		const r = this.radius;
+		const ge = elx( "DIV" );
+		ge . shape = this;
+		ge . classList . add( "circle" );
+		owner = ( owner || doc . body );
+		return ( owner . appendChild( ge ) );
+	}
 }
 </script>
 
@@ -80,6 +119,17 @@ class Workgroup {
 	constructor() {
 		this . state = {};
 		this . state . computers = [];
+	}
+	add( computer ) {
+		const k = computer.hostname;
+		let co = this . choose( k );
+		if ( co ) {}
+	}
+	remove( hostname ) {
+	}
+	choose( hostname ) {
+	}
+	render() {
 	}
 }
 </script>
@@ -115,3 +165,4 @@ class Color {
 	}
 }
 </script>
+
