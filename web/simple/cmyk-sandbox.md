@@ -1,8 +1,22 @@
 
-# CMYK Sanbox
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
+### CMYK Sandbox
+
+----------------------------------------------------------------
+
+# Some Handy Links
+
+> [CMYK Wiki](./)
+> [CMYK Picker](https://www.google.com/search?q=cmyk+color+picker)
+> [CMYK Diagram](https://image.wordlayouts.com/wp-content/uploads/2024/11/color-wheel.png)
+> [Google Search](https://google.com)
+
+----------------------------------------------------------------
 
 # Fractions of 255
+
+----------------------------------------------------------------
 
 | #  |  K   | K * 255 | % |
 |----|------|---------|---|
@@ -17,6 +31,16 @@
 |  8 | 0.8  |  CC.0   |   |
 |  9 | 0.9  |  E5.8   |   |
 | 10 | 1.0  |  FF.0   |   |
+
+----------------------------------------------------------------
+
+# CMYK Color Wheel
+
+<div center>
+ <img src="https://image.wordlayouts.com/wp-content/uploads/2024/11/color-wheel.png" />
+</div>
+
+----------------------------------------------------------------
 
 <script>
 ; doc = ( document )
@@ -38,12 +62,16 @@ function editmode( o ) {
 }
 </script>
 
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
 <script>
 function bummer( e ) {
 	console . error ( e );
 	window  . alert ( e );
 }
 </script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 <script>
 try {
@@ -53,6 +81,7 @@ try {
 }
 </script>
 
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 <script>
 function append_column() {
@@ -66,6 +95,8 @@ function append_column() {
 }
 </script>
 
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
 <script>
 function append_row( items ) {
 	const be = one( "TBODY" );
@@ -77,4 +108,6 @@ function append_row( items ) {
 	items .forEach( add );
 }
 </script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 

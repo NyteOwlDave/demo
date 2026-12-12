@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<style type="text/css">
+@import url("http://nyteowldave.github.io/owl/owl.css");
+
+.description { text-align : center; }
+</style>
+<meta name="generator" content="ReText 7.2.3">
+<title>cmyk-sandbox</title>
+<style type="text/css">
+</style>
+</head>
+<body>
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h3>CMYK Sandbox</h3>
+<hr>
+<h1>Some Handy Links</h1>
+<blockquote>
+<p><a href="./">CMYK Wiki</a>
+<a href="https://www.google.com/search?q=cmyk+color+picker">CMYK Picker</a>
+<a href="https://image.wordlayouts.com/wp-content/uploads/2024/11/color-wheel.png">CMYK Diagram</a>
+<a href="https://google.com">Google Search</a></p>
+</blockquote>
+<hr>
+<h1>Fractions of 255</h1>
+<hr>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>K</th>
+<th>K * 255</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0.0</td>
+<td>00.0</td>
+<td></td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.1</td>
+<td>19.8</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.2</td>
+<td>33.0</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.3</td>
+<td>4C.8</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.4</td>
+<td>66.0</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>0.5</td>
+<td>7F.8</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>0.6</td>
+<td>99.0</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>0.7</td>
+<td>B2.8</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>0.8</td>
+<td>CC.0</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>0.9</td>
+<td>E5.8</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>1.0</td>
+<td>FF.0</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1>CMYK Color Wheel</h1>
+<div center>
+ <img src="https://image.wordlayouts.com/wp-content/uploads/2024/11/color-wheel.png" />
+</div>
+
+<hr>
+<script>
+; doc = ( document )
+</script>
+
+<script>
+function init() {
+    const m = all( "TD" );
+    m . forEach( editmode );
+}
+function all( q ) {
+    return arr( doc . querySelectorAll( q ) );
+}
+function arr( o ) {
+    return Array.from( o || [] );
+}
+function editmode( o ) {
+    o . contentEditable = true;
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function bummer( e ) {
+    console . error ( e );
+    window  . alert ( e );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+try {
+    init();
+} catch ( e ) {
+    bummer ( e )
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function append_column() {
+    const be = one( "TBODY" );
+    const extend =( re )=> {
+        const ce = re . insertCell();
+        ce . texContent = "?";
+    };
+    const m = arr( be . rows );
+    m.forEach( extend );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function append_row( items ) {
+    const be = one( "TBODY" );
+    const re = be . insertRow();
+    const add =( s )=> {
+        const ce = re . insertCell();
+        cd . textContent = ( str( s ) || "?" );
+    };
+    items .forEach( add );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+</body>
+</html>
