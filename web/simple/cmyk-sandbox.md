@@ -1,7 +1,13 @@
+<script>
+document . title = "CMYK Sandbox";
+</script>
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
-### CMYK Sandbox
+### ~~( CMYK Sandbox )~~
+
+> [Tower](http://dave-tower/demo/web/simple/)
+> [Omega](http://dave-omega/demo/web/simple/)
 
 ----------------------------------------------------------------
 
